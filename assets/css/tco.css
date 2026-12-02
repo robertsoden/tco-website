@@ -1445,6 +1445,42 @@ blockquote p:last-child {
     justify-content: flex-start;
 }
 
+/* Report pages: download button row and data tables */
+.report-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.page-prose .report-actions a.cta-button {
+    text-decoration: none;
+}
+
+.page-prose table {
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.5rem;
+    font-size: var(--text-base);
+}
+
+.page-prose th,
+.page-prose td {
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--border-color, #ddd);
+    text-align: left;
+    vertical-align: top;
+}
+
+.page-prose th {
+    color: var(--primary-color);
+    font-weight: var(--font-weight-semibold);
+    border-bottom-width: 2px;
+}
+
 /* "News →" links on Our Work project bullets */
 a.project-news {
     white-space: nowrap;
