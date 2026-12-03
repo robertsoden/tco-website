@@ -4,11 +4,6 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
-  # Off the Books launch: pushes from Claude's cloud don't trigger the push
-  # event, so rebuild every 5 min from 8:00 to 8:55am ET on Dec 3.
-  # Remove after launch (otherwise it repeats every Dec 3).
-  schedule:
-    - cron: "*/5 13 3 12 *"
 
 permissions:
   contents: read
