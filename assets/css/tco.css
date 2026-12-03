@@ -1455,10 +1455,6 @@ blockquote p:last-child {
 }
 
 .report-hero {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 1.5rem 2rem;
     margin-bottom: 2rem;
 }
 
@@ -1467,13 +1463,22 @@ blockquote p:last-child {
 }
 
 .report-cover {
-    flex: 0 0 auto;
     display: block;
-    width: 200px;
-    max-width: 60%;
+    float: right;
+    width: 300px;
+    margin: 0 0 1.5rem 2.5rem;
     line-height: 0;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (max-width: 640px) {
+    .report-cover {
+        float: none;
+        width: 240px;
+        max-width: 70%;
+        margin: 0 0 1.5rem;
+    }
 }
 
 .report-cover:hover,
