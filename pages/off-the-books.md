@@ -5,15 +5,19 @@ subtitle: "Modelling the full lifecycle emissions of Canada's proposed LNG expan
 permalink: /reports/off-the-books/
 description: "A Toronto Climate Observatory report modelling the full lifecycle greenhouse gas emissions of Canada's nine operating, under-construction and proposed LNG export terminals."
 report_pdf: /assets/reports/off-the-books.pdf
+report_cover: /assets/reports/off-the-books-cover.jpg
 # Open model, asset register and results
 data_url: https://github.com/torontoclimateobservatory/canada_lng_expansion
 ---
 
 {% if page.report_pdf %}
-<p class="report-actions">
-  <a class="cta-button" href="{{ page.report_pdf | relative_url }}">Download the report (PDF)</a>
-  {% if page.data_url %}<a class="report-secondary-link" href="{{ page.data_url }}">Model, data and code</a>{% endif %}
-</p>
+<div class="report-hero">
+  {% if page.report_cover %}<a class="report-cover" href="{{ page.report_pdf | relative_url }}"><img src="{{ page.report_cover | relative_url }}" alt="Cover of the report Off the Books: Modelling the full lifecycle emissions of Canada's proposed LNG expansion" width="800" height="1036"></a>{% endif %}
+  <p class="report-actions">
+    <a class="cta-button" href="{{ page.report_pdf | relative_url }}">Download the report (PDF)</a>
+    {% if page.data_url %}<a class="report-secondary-link" href="{{ page.data_url }}">Model, data and code</a>{% endif %}
+  </p>
+</div>
 {% endif %}
 
 Canada is planning a significant expansion of its liquefied natural gas (LNG) export industry. One terminal is already shipping to Asia, three more are under construction, and five others await a final decision. Together, these nine terminals could produce 86 million tonnes of LNG a year. That is 16% of the world's LNG production capacity in 2025, and close to what Qatar or Australia already export.

@@ -1454,6 +1454,40 @@ blockquote p:last-child {
     margin-bottom: 2rem;
 }
 
+.report-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.report-hero .report-actions {
+    margin-bottom: 0;
+}
+
+.report-cover {
+    flex: 0 0 auto;
+    display: block;
+    width: 200px;
+    max-width: 60%;
+    line-height: 0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.report-cover:hover,
+.report-cover:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+}
+
+.report-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .page-prose .report-actions a.cta-button {
     text-decoration: none;
 }
